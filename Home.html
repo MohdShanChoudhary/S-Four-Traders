@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Four Traders | Premium Iron & Scrap Solutions</title>
+        <!-- SEO Meta -->
+        <meta name="description" content="S Four Traders — Reliable supplier of TMT bars, M.S. angles, channels, girders, flat bars, round & square bars and iron scrap across India. Competitive pricing, bulk supply, and timely delivery from Muzaffarnagar (U.P). Contact +91 90842 96657 for quotes and inquiries.">
+        <meta name="keywords" content="TMT bars, MS angle, MS channels, iron scrap, steel supplier India, S Four Traders, Muzaffarnagar steel, bulk steel supplier, MS flat bar, MS girder">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://www.sfourtraders.com/">
+
+        <!-- Open Graph / Facebook -->
+        <meta property="og:title" content="S Four Traders — Iron & Steel Supplier in India">
+        <meta property="og:description" content="Quality TMT bars, M.S. sections, and iron scrap. Trusted supplier with 20+ years experience. Contact us at +91 90842 96657.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.sfourtraders.com/">
+        <meta property="og:image" content="/hero.webp">
+
+        <!-- Twitter -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="S Four Traders — Iron & Steel Supplier in India">
+        <meta name="twitter:description" content="Quality TMT bars, M.S. sections and iron scrap. Contact +91 90842 96657 for quotes and bulk orders.">
+
+        <!-- Structured Data (Organization) -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "S Four Traders",
+            "url": "https://www.sfourtraders.com/",
+            "logo": "https://www.sfourtraders.com/logo.png",
+            "telephone": "+919084296657",
+            "email": "info@sfourtraders.com",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Opp. Vardhman Refractory, Shamli Bypass Road",
+                "addressLocality": "Muzaffarnagar",
+                "addressRegion": "Uttar Pradesh",
+                "postalCode": "",
+                "addressCountry": "IN"
+            },
+            "sameAs": []
+        }
+        </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #A0522D;
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --secondary: #333;
+            --iron: #2C3E50;
+            --rust: #8B4513;
+            --ore: #3D3D3D;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        body { line-height: 1.6; color: var(--dark); background-color: #fff; }
+
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2C3E50 100%);
+            color: white;
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        nav ul li a:hover { color: var(--primary); }
+
+        .menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+
+        section { padding: 80px 10% 40px; }
+        .hero { 
+            height: 60vh; 
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.6), rgba(160, 82, 45, 0.5)), url('hero.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        h2 { border-left: 5px solid var(--primary); padding-left: 15px; margin-bottom: 30px; color: #2C3E50; }
+
+        /* --- Original grid fallback (kept for other sections) --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+            padding: 20px;
+            border: 2px solid rgba(160, 82, 45, 0.2);
+            border-radius: 12px;
+            transition: all 0.35s cubic-bezier(0.23, 1, 0.320, 1);
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(44, 62, 80, 0.1);
+            transform-style: preserve-3d;
+        }
+
+        .card:hover { 
+            transform: translateY(-8px) perspective(1000px) rotateX(5deg);
+            border-color: var(--primary);
+            box-shadow: 0 15px 40px rgba(160, 82, 45, 0.2), 0 0 30px rgba(160, 82, 45, 0.15);
+        }
+
+        /* Product card specifics */
+        .product-card { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+        }
+        .product-image { 
+            width: 100%; 
+            height: 160px; 
+            object-fit: cover; 
+            border-radius: 8px; 
+            margin-bottom: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.35s ease;
+        }
+        .product-card:hover .product-image {
+            box-shadow: 0 12px 30px rgba(255, 106, 0, 0.2);
+            transform: scale(1.05);
+        }
+        .product-card h3 { 
+            margin-bottom: 8px;
+            color: var(--dark);
+            font-size: 1.1rem;
+        }
+        .product-card p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+        .info-btn {
+            background: linear-gradient(135deg, var(--primary) 0%, #8B4513 100%);
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(160, 82, 45, 0.3);
+        }
+        .info-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(160, 82, 45, 0.4);
+        }
+        .info-btn:active {
+            transform: translateY(-1px);
+        }
+        .info-btn i { font-size: 1rem; }
+
+        /* --- Slider styles --- */
+        .slider {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .slider-track-wrapper {
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .slider-track {
+            display: flex;
+            gap: 20px;
+            transition: transform 0.35s ease;
+            will-change: transform;
+        }
+
+        /* Make each card a fixed flex item inside the slider */
+        .slider-track .card {
+            min-width: 240px;
+            flex: 0 0 240px;
+            margin-bottom: 0;
+            text-align: center;
+        }
+
+        .slider-btn {
+            background: rgba(0,0,0,0.06);
+            border: 1px solid rgba(0,0,0,0.08);
+            color: var(--dark);
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+        }
+        .slider-btn[disabled] { opacity: 0.45; cursor: default; }
+
+        /* Modal */
+        .modal {
+            position: fixed;
+            inset: 0;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0,0,0,0.6);
+            z-index: 2000;
+            padding: 20px;
+        }
+        .modal.open { display: flex; }
+        .modal-content {
+            background: white;
+            width: 100%;
+            max-width: 700px;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            animation: modalIn 0.18s ease;
+        }
+        @keyframes modalIn { from { transform: translateY(8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        .modal-content img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 6px; margin-bottom: 12px; }
+        .modal-close {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            background: transparent;
+            border: none;
+            font-size: 1.6rem;
+            cursor: pointer;
+            color: #333;
+        }
+
+        .scrap-box { background: #e9ecef; border-radius: 8px; padding: 30px; margin-bottom: 20px; }
+
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+        
+        /* Contact info card */
+        .contact-info-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 
+                0 10px 30px rgba(44, 62, 80, 0.1),
+                0 20px 50px rgba(160, 82, 45, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            transform: perspective(1000px) rotateX(2deg) rotateY(2deg);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(160, 82, 45, 0.2);
+        }
+        .contact-info-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+            box-shadow: 
+                0 15px 40px rgba(44, 62, 80, 0.15),
+                0 25px 60px rgba(160, 82, 45, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 106, 0, 0.1);
+        }
+        .contact-info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .contact-info-item i {
+            color: var(--primary);
+            font-size: 1.5rem;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(160, 82, 45, 0.1);
+            border-radius: 50%;
+        }
+        .contact-info-item p {
+            margin: 0;
+            color: #333;
+            line-height: 1.5;
+        }
+        .contact-info-item strong {
+            display: block;
+            color: var(--primary);
+            margin-bottom: 2px;
+            font-size: 0.9rem;
+        }
+        
+        /* Form card */
+        .contact-form-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 
+                0 10px 30px rgba(44, 62, 80, 0.1),
+                0 20px 50px rgba(160, 82, 45, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            transform: perspective(1000px) rotateX(-2deg) rotateY(-2deg);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(160, 82, 45, 0.2);
+        }
+        .contact-form-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+            box-shadow: 
+                0 15px 40px rgba(44, 62, 80, 0.15),
+                0 25px 60px rgba(160, 82, 45, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+        form input, form textarea { 
+            width: 100%; 
+            padding: 12px 14px; 
+            margin: 10px 0; 
+            border: 1.5px solid rgba(160, 82, 45, 0.2);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            background: #fafafa;
+        }
+        form input:focus, form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: white;
+            box-shadow: 0 0 0 3px rgba(160, 82, 45, 0.1);
+        }
+        button { 
+            background: linear-gradient(135deg, var(--primary) 0%, #8B4513 100%);
+            color: white; 
+            padding: 12px 28px; 
+            border: none; 
+            cursor: pointer; 
+            font-weight: bold;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-top: 8px;
+            font-size: 1rem;
+        }
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(160, 82, 45, 0.4);
+        }
+        button:active {
+            transform: translateY(0);
+        }
+
+        footer { background: linear-gradient(135deg, #1a1a1a 0%, #2C3E50 100%); color: white; text-align: center; padding: 40px 10%; margin-top: 40px; }
+
+        /* About 3D card */
+        .about-3d-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 
+                0 10px 30px rgba(44, 62, 80, 0.1),
+                0 20px 50px rgba(160, 82, 45, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            transform: perspective(1000px) rotateX(2deg) rotateY(-2deg);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(160, 82, 45, 0.15);
+        }
+        .about-3d-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+            box-shadow: 
+                0 15px 40px rgba(44, 62, 80, 0.15),
+                0 25px 60px rgba(160, 82, 45, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+        .about-3d-card h3 {
+            color: var(--primary);
+            margin-bottom: 16px;
+            font-size: 1.4rem;
+        }
+        .about-3d-card p {
+            color: #444;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        @media (max-width: 1024px) {
+            .slider-track .card { min-width: 210px; flex: 0 0 210px; }
+        }
+        @media (max-width: 768px) {
+            .menu-toggle { display: block; }
+            nav ul { 
+                display: none; 
+                flex-direction: column; 
+                position: absolute; 
+                top: 60px; left: 0; 
+                width: 100%; 
+                background: var(--dark); 
+                padding: 20px;
+            }
+            nav ul.active { display: flex; }
+            nav ul li { margin: 10px 0; }
+            .contact-container { grid-template-columns: 1fr; }
+            .product-image { height: 140px; }
+            .slider-track .card { min-width: 80%; flex: 0 0 80%; } /* show one on small screens */
+        }
+        /* WhatsApp floating button */
+        .whatsapp-btn{
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            background: #25D366;
+            color: #fff;
+            padding: 12px 16px;
+            border-radius: 999px;
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.2);
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            text-decoration: none;
+            font-weight: 700;
+            z-index: 2000;
+            transition: transform 0.14s ease, box-shadow 0.14s ease;
+        }
+        .whatsapp-btn:hover{ transform: translateY(-4px); box-shadow: 0 14px 30px rgba(37, 211, 102, 0.28); }
+        .whatsapp-btn i { font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">S FOUR TRADERS</div>
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#iron-scrap">Iron Scrap</a></li>
+              
+                <li><a href="#about">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Reliable Iron & Steel Trading</h1>
+        <p>Quality Products | Ethical Sourcing | Industrial Excellence</p>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <div class="slider" aria-label="Products carousel">
+            <button class="slider-btn prev" aria-label="Previous product" disabled><i class="fas fa-chevron-left"></i></button>
+
+            <div class="slider-track-wrapper" tabindex="0" aria-roledescription="carousel">
+                <div class="slider-track" id="products-track">
+                    <!-- product items -->
+                    <div class="card product-card" data-name="TMT Bars" data-desc="High-strength TMT bars suitable for construction and reinforcement. Available in multiple grades and sizes." data-img="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="tmt.webp" alt="TMT Bars">
+                        <h3>TMT Bars</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. Angle" data-desc="Hot-rolled M.S. angle sections for structural and framing applications." data-img="ms-angle.png">
+                        <img class="product-image" src="ms-angle.png" alt="M.S. Angle">
+                        <h3>M.S. Angle</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. Channels" data-desc="Robust M.S. channels for beams and supporting structures." data-img="https://images.unsplash.com/photo-1576493139594-6a6e0b0e6d41?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="ms channel.jpeg" alt="M.S. Channels">
+                        <h3>M.S. Channels</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. T-Iron" data-desc="M.S. T-Iron sections used for precise joining and support in structures." data-img="https://images.unsplash.com/photo-1513639773920-d83a55db4c67?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="T-Iron.jpg" alt="M.S. T-Iron">
+                        <h3>M.S. T-Iron</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. Flat Bar" data-desc="Versatile flat bars for manufacturing and fabrication uses." data-img="https://images.unsplash.com/photo-1574658519514-ceef40dadb8e?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="ms flat bar.jpeg" alt="M.S. Flat Bar">
+                        <h3>M.S. Flat Bar</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. Girder" data-desc="Heavy-duty girders for large structural spans and industrial projects." data-img="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="Girder.webp" alt="M.S. Girder">
+                        <h3>M.S. Girder</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. Square Bar" data-desc="Precision square bars for machining and structural uses." data-img="https://images.unsplash.com/photo-1513639773920-d83a55db4c67?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="ms-square-bar-.webp" alt="M.S. Square Bar">
+                        <h3>M.S. Square Bar</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+
+                    <div class="card product-card" data-name="M.S. Round Bars" data-desc="High-quality round bars suitable for rotating parts and fabrication." data-img="https://images.unsplash.com/photo-1576493139594-6a6e0b0e6d41?auto=format&fit=crop&q=80&w=1000">
+                        <img class="product-image" src="steel-round.webp">
+                        <h3>M.S. Round Bars</h3>
+                        <button class="info-btn" type="button"><i class="fas fa-info-circle"></i> Info</button>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider-btn next" aria-label="Next product"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section id="iron-scrap" style="background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);">
+        <h2>About S Four Traders</h2>
+        <div class="about-3d-card">
+            <h3>India's Trusted Iron & Steel Trading Partner</h3>
+            <p>S Four Traders is a leading iron and steel trading company in India with more than 20+ years of experience in supplying high-quality iron and steel materials. We are a reliable TMT bar supplier and MS steel dealer, offering a complete range of products including TMT Bars, M.S. Angle, M.S. Channels, M.S. T-Iron, M.S. Flat Bar, M.S. Girder, M.S. Square Bar, and M.S. Round Bars for construction, infrastructure, and industrial applications.</p>
+            <p style="margin-top: 16px;">Along with finished steel products, we are also well-known iron scrap dealers, trading in all types of iron scrap and mixed scrap materials through our dedicated Iron Scrap sections. With a strong logistics and supply network, S Four Traders supplies iron and steel materials to multiple states across India, ensuring consistent quality, competitive pricing, and on-time delivery.</p>
+            <p style="margin-top: 16px;">Our long-standing industry expertise enables us to meet bulk and customized requirements, making us a trusted partner for all types of iron items and scrap materials.</p>
+        </div>
+    </section>
+
+  
+
+    <section id="contact" style="background: linear-gradient(135deg, #f0f0f0 0%, #e5e5e5 100%);">
+        <h2>Get In Touch With Us</h2>
+        <div class="contact-container">
+            <div class="contact-info-card">
+                <h3 style="color: var(--primary); margin-bottom: 24px;">Contact Information</h3>
+                <div class="contact-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Address</strong>
+                        <p>Opp. Vardhman Refractory, Shamli Bypass Road, Muzaffarnagar (U.P.)</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email</strong>
+                        <p><a href="mailto:info@sfourtraders.com" style="color: var(--primary); text-decoration: none;">info@sfourtraders.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <strong>Phone</strong>
+                        <p><a href="tel:+919084296657" style="color: var(--primary); text-decoration: none;">+91 90842 96657</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-card">
+                <h3 style="color: var(--primary); margin-bottom: 20px;">Send us a Message</h3>
+                <form id="homeContactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="4" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <img id="modal-img" src="" alt="">
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 S Four Traders. All Rights Reserved.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #888;">Strength in Every Steel.</p>
+    </footer>
+
+    <a class="whatsapp-btn" href="https://wa.me/919084296657" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i> Info
+    </a>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        }
+
+        // Make product Info buttons open WhatsApp with a pre-filled product inquiry
+        (function() {
+            const whatsappNumber = '919084296657'; // international format without + (India +91)
+
+            document.querySelectorAll('.info-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const card = e.currentTarget.closest('.product-card');
+                    const name = (card && (card.dataset.name || card.querySelector('.product-image')?.alt)) || 'this product';
+                    const message = `Can I have more info about this product "${name}"`;
+                    const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+                    window.open(url, '_blank', 'noopener');
+                });
+            });
+        })();
+
+        // Slider logic
+        (function () {
+            const wrapper = document.querySelector('.slider-track-wrapper');
+            const track = document.getElementById('products-track');
+            const prevBtn = document.querySelector('.slider-btn.prev');
+            const nextBtn = document.querySelector('.slider-btn.next');
+
+            let index = 0;
+            let itemWidth = 0;
+            let gap = 20; // match CSS .slider-track gap
+            let maxIndex = 0;
+
+            function calcMeasurements() {
+                const items = track.children;
+                if (!items.length) return;
+                const firstRect = items[0].getBoundingClientRect();
+                itemWidth = Math.round(firstRect.width);
+                const visible = Math.floor(wrapper.offsetWidth / (itemWidth + gap));
+                maxIndex = Math.max(0, items.length - Math.max(1, visible));
+                updateButtons();
+                goTo(index); // re-apply transform with new width
+            }
+
+            function goTo(i) {
+                index = Math.min(Math.max(0, i), maxIndex);
+                const x = index * (itemWidth + gap);
+                track.style.transform = `translateX(-${x}px)`;
+                updateButtons();
+            }
+
+            function updateButtons() {
+                prevBtn.disabled = index <= 0;
+                nextBtn.disabled = index >= maxIndex;
+            }
+
+            prevBtn.addEventListener('click', () => goTo(index - 1));
+            nextBtn.addEventListener('click', () => goTo(index + 1));
+
+            // keyboard support when wrapper focused
+            wrapper.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(index - 1); }
+                if (e.key === 'ArrowRight') { e.preventDefault(); goTo(index + 1); }
+            });
+
+            // Responsive recalculation
+            window.addEventListener('resize', calcMeasurements);
+            // Initial calc after images load
+            window.addEventListener('load', () => {
+                // Wait a tick for images/CSS to layout
+                setTimeout(calcMeasurements, 50);
+            });
+
+            // Also recalc if images change size
+            const ro = new ResizeObserver(calcMeasurements);
+            ro.observe(wrapper);
+        })();
+
+        // Home page contact form: redirect to WhatsApp with Question and Email
+        (function(){
+            const form = document.getElementById('homeContactForm');
+            if (!form) return;
+
+            form.addEventListener('submit', function(e){
+                e.preventDefault();
+                const emailEl = form.querySelector('input[type="email"]');
+                const msgEl = form.querySelector('textarea');
+                const email = emailEl ? emailEl.value.trim() : '';
+                const question = msgEl ? msgEl.value.trim() : '';
+
+                if (!email || !question) {
+                    alert('Please enter your email and message before submitting.');
+                    return;
+                }
+
+                const waMessage = 'Question: ' + question + '\nEmail: ' + email;
+                const waNumber = '919084296657';
+                const waUrl = 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(waMessage);
+                window.open(waUrl, '_blank', 'noopener');
+            });
+        })();
+    </script>
+</body>
+</html>
